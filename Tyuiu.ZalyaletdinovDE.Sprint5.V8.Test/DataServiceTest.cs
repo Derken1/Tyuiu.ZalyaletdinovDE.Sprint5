@@ -1,4 +1,4 @@
-﻿namespace Tyuiu.ZalyaletdinovDE.Sprint5.V8.Test
+﻿namespace Tyuiu.ZalyaletdinovDE.Sprint5.Task1.V8.Test
 {
     [TestClass]
     public sealed class DataServiceTest
