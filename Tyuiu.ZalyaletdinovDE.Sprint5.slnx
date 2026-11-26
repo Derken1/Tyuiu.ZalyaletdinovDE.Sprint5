@@ -4,4 +4,5 @@
     <Project Path="Tyuiu.ZalyaletdinovDE.Sprint5.Task0.V5.Test/Tyuiu.ZalyaletdinovDE.Sprint5.Task0.V5.Test.csproj" />
     <Project Path="Tyuiu.ZalyaletdinovDE.Sprint5.Task0.V5/Tyuiu.ZalyaletdinovDE.Sprint5.Task0.V5.csproj" />
   </Folder>
+  <Folder Name="/Task1/" />
 </Solution>
