@@ -14,7 +14,7 @@ namespace Tyuiu.ZalyaletdinovDE.Sprint5.Task3.V1
             Console.WriteLine("* Спринт #5                                                               *");
             Console.WriteLine("* Тема: Добавление к решению итоговых проектов по спринту                 *");
             Console.WriteLine("* Задание #3                                                              *");
-            Console.WriteLine("* Вариант #5                                                             *");
+            Console.WriteLine("* Вариант #1                                                              *");
             Console.WriteLine("* Выполнил: Залялетдинов Д. Э. | РППб-26-1                                *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
