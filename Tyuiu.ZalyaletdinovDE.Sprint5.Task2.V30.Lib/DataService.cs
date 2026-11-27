@@ -53,6 +53,7 @@ namespace Tyuiu.ZalyaletdinovDE.Sprint5.Task2.V30.Lib
                 {
                     File.AppendAllText(path, str);
                 }
+                str = "";
             }
 
             return path;
