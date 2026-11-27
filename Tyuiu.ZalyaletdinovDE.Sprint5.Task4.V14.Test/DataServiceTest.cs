@@ -6,7 +6,7 @@
         [TestMethod]
         public void ValidLoadFromDataFile()
         {
-            string path = @"C:\DataSprint5\InPutDataFileTask4V14.txt";
+            string path = @"C:\DataSprint5\InPutDataFileTask4V0.txt";
 
             FileInfo file = new FileInfo(path);
             bool FileExists = file.Exists;
