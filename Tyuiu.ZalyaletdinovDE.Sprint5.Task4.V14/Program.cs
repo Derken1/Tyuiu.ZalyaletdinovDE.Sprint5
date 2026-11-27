@@ -7,7 +7,7 @@ namespace Tyuiu.ZalyaletdinovDE.Sprint5.Task4.V14
         static void Main(string[] args)
         {
             DataService ds = new DataService();
-            string path = @"C:\DataSprint5\InPutDataFileTask4V0.txt";
+            string path = Path.Combine("C:", "DataSprint5", "InPutDataFileTask4V0.txt");
 
             Console.Title = "Спринт #5 | Выполнил: Залялетдинов Д. Э. | РППб-26-1";
             Console.WriteLine("***************************************************************************");
