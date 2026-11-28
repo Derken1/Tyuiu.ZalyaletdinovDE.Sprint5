@@ -11,7 +11,7 @@ namespace Tyuiu.ZalyaletdinovDE.Sprint5.Task5.V27.Lib
 
             for (int i = 0; i < strings.Length; i++)
             {
-                if (int.TryParse(strings[i], out int number) && number % 6 == 0)
+                if (int.TryParse(strings[i], out int number) && number % 5 == 0)
                 {
                     nums.Add(number);
                 }
