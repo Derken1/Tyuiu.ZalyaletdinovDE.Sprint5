@@ -21,7 +21,7 @@ namespace Tyuiu.ZalyaletdinovDE.Sprint5.Task7.V5.Lib
                     strLine += text[i];
                 }
             }
-            File.WriteAllText(pathSaveFile, strLine);
+            File.WriteAllText(pathSaveFile, strLine.Trim());
             return pathSaveFile;
         }
     }
