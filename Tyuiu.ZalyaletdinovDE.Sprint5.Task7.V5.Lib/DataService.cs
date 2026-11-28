@@ -14,6 +14,7 @@ namespace Tyuiu.ZalyaletdinovDE.Sprint5.Task7.V5.Lib
             string strLine = "";
             string latinChar = "QWERTYUIOPASDFGHJKLZXCVBNMqwertyuiopasdfghjklzxcvbnm";
             string text = File.ReadAllText(path);
+
             for (int i = 0; i < text.Length; i++)
             {
                 if (!latinChar.Contains(text[i]))
@@ -21,7 +22,16 @@ namespace Tyuiu.ZalyaletdinovDE.Sprint5.Task7.V5.Lib
                     strLine += text[i];
                 }
             }
-            strLine = strLine.Replace(" ,", ",").Replace(" .", ".").Trim();
+            while (strLine.Contains("  "))
+            {
+                strLine = strLine.Replace("  ", " ");
+            }
+            strLine = strLine
+                .Replace(" .", ".")
+                .Replace(" ,", ",")
+                .Replace(" !", "!")
+                .Replace(" ?", "?")
+                .Trim();
             File.WriteAllText(pathSaveFile, strLine);
             return pathSaveFile;
         }
